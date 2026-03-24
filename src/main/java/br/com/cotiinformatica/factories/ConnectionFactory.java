@@ -11,7 +11,7 @@ public class ConnectionFactory {
      */
     public static Connection getConnection() throws Exception {
 
-        var host = "jdbc:postgresql://localhost:5432/bdpedidos";
+        var host = "jdbc:postgresql://localhost:5432/bd-pedidos";
         var user = "postgres";
         var pass = "coti";
 
